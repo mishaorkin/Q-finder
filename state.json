@@ -209,9 +209,17 @@
         "Imanta, RVC|03.12.2026": 1796040094.4076583,
         "Rīgas veselības centrs (visas filiāles)|03.12.2026": 1796040094.4076583,
         "Aizkraukles klīnika|11.01.2027": 1796045485.3737383,
-        "Aizkraukles klīnika|12.01.2027": 1796047892.084518
+        "Aizkraukles klīnika|12.01.2027": 1796091096.9491122
       }
     }
   },
-  "pending": {}
+  "pending": {
+    "382620443": [
+      {
+        "text": "🟢 ПОЯВИЛИСЬ МЕСТА!\n\nУслуга: Ultrasonogrāfija vēdera dobumam (Ультрасонография брюшной полости)\n\n🟢 Aizkraukles klīnika — 12.01.2027 (Bērzu iela 5, Aizkraukle)\n\nСкорее записывайтесь:\nhttps://eveselibaspunkts.lv/lv/Booking/Institutions?ServiceCode=176",
+        "code": "176",
+        "lang": "ru"
+      }
+    ]
+  }
 }
