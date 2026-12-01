@@ -213,13 +213,5 @@
       }
     }
   },
-  "pending": {
-    "382620443": [
-      {
-        "text": "🟢 ПОЯВИЛИСЬ МЕСТА!\n\nУслуга: Ultrasonogrāfija vēdera dobumam (Ультрасонография брюшной полости)\n\n🟢 Aizkraukles klīnika — 12.01.2027 (Bērzu iela 5, Aizkraukle)\n\nСкорее записывайтесь:\nhttps://eveselibaspunkts.lv/lv/Booking/Institutions?ServiceCode=176",
-        "code": "176",
-        "lang": "ru"
-      }
-    ]
-  }
+  "pending": {}
 }
