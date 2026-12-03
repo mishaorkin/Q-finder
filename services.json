@@ -14,16 +14,9 @@
     "en": "Skin biopsy sampling using the Punch method"
   },
   {
-    "code": "387",
-    "lv": "Ādas fotoatjaunošana ar lāzeru",
-    "spec": 1,
-    "ru": "Фотоомоложение кожи лазером",
-    "en": "Laser skin photorejuvenation"
-  },
-  {
     "code": "01",
     "lv": "Aktuāli! Vakcinācija (potēšana) pret ērču encefalītu",
-    "spec": 18,
+    "spec": 22,
     "ru": "Актуально! Вакцинация (прививка) от клещевого энцефалита",
     "en": "News! Vaccination (inoculation) against tick-borne encephalitis"
   },
@@ -37,7 +30,7 @@
   {
     "code": "184",
     "lv": "Aktuāli! Vakcinācija (potēšana) pret gripu",
-    "spec": 22,
+    "spec": 23,
     "ru": "Актуально! Вакцинация (прививка) от гриппа",
     "en": "News! Influenza vaccination (inoculation)"
   },
@@ -79,7 +72,7 @@
   {
     "code": "172",
     "lv": "Amplipulss",
-    "spec": 8,
+    "spec": 9,
     "ru": "Амплипульс",
     "en": "Amplipulss"
   },
@@ -93,7 +86,7 @@
   {
     "code": "154",
     "lv": "Anesteziologa, reanimatologa konsultācija",
-    "spec": 73,
+    "spec": 60,
     "ru": "Консультация анестезиолога-реаниматолога",
     "en": "Anaesthesiologist and intensivist consultation"
   },
@@ -149,7 +142,7 @@
   {
     "code": "114",
     "lv": "Aparāta pedikīrs",
-    "spec": 2,
+    "spec": 4,
     "ru": "Аппаратный педикюр",
     "en": "Aparāta pedikīrs"
   },
@@ -198,21 +191,21 @@
   {
     "code": "160",
     "lv": "Ārsta attālināta konsultācija par analīžu rezultātiem",
-    "spec": 6,
+    "spec": 7,
     "ru": "Дистанционная консультация врача о результатах анализов",
     "en": "Doctor's remote consultation about test results"
   },
   {
     "code": "491",
     "lv": "Ārstnieciskā masāža",
-    "spec": 18,
+    "spec": 17,
     "ru": "Лечебный массаж",
     "en": "Therapeutic massage"
   },
   {
     "code": "48",
     "lv": "Ārstnieciskā pēdu aprūpe (podologs)",
-    "spec": 60,
+    "spec": 59,
     "ru": "Медицинский уход за ступнями (подолог)",
     "en": "Therapeutic foot care (podiatrist)"
   },
@@ -226,7 +219,7 @@
   {
     "code": "341",
     "lv": "Ārstnieciskā vingrošana grupā",
-    "spec": 7,
+    "spec": 8,
     "ru": "Лечебная гимнастика в группе",
     "en": "Ārstnieciskā vingrošana grupā"
   },
@@ -240,7 +233,7 @@
   {
     "code": "36",
     "lv": "Ārstnieciskās vingrošanas nodarbība",
-    "spec": 10,
+    "spec": 8,
     "ru": "Занятие по лечебной гимнастике",
     "en": "Ārstnieciskās vingrošanas nodarbība"
   },
@@ -261,14 +254,14 @@
   {
     "code": "388",
     "lv": "Asinsvadu ārstēšana ar lāzeru",
-    "spec": 3,
+    "spec": 2,
     "ru": "Лечение сосудов лазером",
     "en": "Vascular treatment with laser"
   },
   {
     "code": "168",
     "lv": "Asinsvadu ķirurga konsultācija",
-    "spec": 14,
+    "spec": 13,
     "ru": "Консультация сосудистого хирурга",
     "en": "Consultation with a vascular surgeon"
   },
@@ -289,7 +282,7 @@
   {
     "code": "38",
     "lv": "Atkārtota podologa konsultācija",
-    "spec": 3,
+    "spec": 4,
     "ru": "Повторная консультация подолога",
     "en": "Repeated podiatrist consultation"
   },
@@ -310,7 +303,7 @@
   {
     "code": "478",
     "lv": "Audiologopēda individuāla nodarbība",
-    "spec": 9,
+    "spec": 10,
     "ru": "Индивидуальное занятие аудиологопеда",
     "en": "Individual session with a speech-language pathologist (audiology)"
   },
@@ -331,7 +324,7 @@
   {
     "code": "121",
     "lv": "Audiologopēda pirmreizēja konsultācija bērnam",
-    "spec": 11,
+    "spec": 10,
     "ru": "Первичная консультация аудиологопеда для ребёнка",
     "en": "Initial consultation with a speech-language pathologist (audiology) for a child"
   },
@@ -359,7 +352,7 @@
   {
     "code": "82",
     "lv": "Augšējā endoskopija (gastroskopija) un apakšējā endoskopija (kolonoskopija)",
-    "spec": 7,
+    "spec": 8,
     "ru": "Верхняя эндоскопия (гастроскопия) и нижняя эндоскопия (колоноскопия)",
     "en": "Augšējā endoskopija (gastroskopija) un apakšējā endoskopija (kolonoskopija)"
   },
@@ -415,7 +408,7 @@
   {
     "code": "25",
     "lv": "Bērnu ķirurga konsultācija",
-    "spec": 6,
+    "spec": 7,
     "ru": "Консультация детского хирурга",
     "en": "Consultation with a paediatric surgeon"
   },
@@ -513,7 +506,7 @@
   {
     "code": "355",
     "lv": "! COVID-19 vakcinācija",
-    "spec": 9,
+    "spec": 10,
     "ru": "! Вакцинация Covid-19",
     "en": "! COVID-19 vaccination"
   },
@@ -534,7 +527,7 @@
   {
     "code": "156",
     "lv": "Datortomogrāfija",
-    "spec": 3,
+    "spec": 2,
     "ru": "Компьютерная томография",
     "en": "Computed tomography"
   },
@@ -688,7 +681,7 @@
   {
     "code": "307",
     "lv": "Dežūrārsta konsultācija bērnam",
-    "spec": 12,
+    "spec": 13,
     "ru": "Консультация дежурного врача для ребенка",
     "en": "Consultation of a child by a doctor"
   },
@@ -730,7 +723,7 @@
   {
     "code": "45",
     "lv": "Doplerogrāfija (Duplex) galvas, kakla asinsvadiem",
-    "spec": 42,
+    "spec": 41,
     "ru": "Допплерография (Duplex) сосудов головы, шеи",
     "en": "Doppler (Duplex) of head, neck vessels"
   },
@@ -744,7 +737,7 @@
   {
     "code": "46",
     "lv": "Doplerogrāfija (Duplex) kāju, roku vēnām, artērijām",
-    "spec": 8,
+    "spec": 7,
     "ru": "Допплерография (Duplex) вен и артерий ног, рук",
     "en": "Doppler (Duplex) of veins, arteries of legs, arms"
   },
@@ -758,7 +751,7 @@
   {
     "code": "180",
     "lv": "Doplerogrāfija (Duplex) kāju vēnām, artērijām",
-    "spec": 16,
+    "spec": 15,
     "ru": "Допплерография (Duplex) вен, артерий ног",
     "en": "Doppler (Duplex) of leg veins, arteries"
   },
@@ -779,14 +772,14 @@
   {
     "code": "217",
     "lv": "Ehokardiogrāfija bērnam (obligāti norādot bērna vecumu piezīmēs)",
-    "spec": 10,
+    "spec": 9,
     "ru": "Эхокардиография для ребенка (обязательно указать возраст ребенка в примечании)",
     "en": "Echocardiogram for a child (must specify child's age in the notes)"
   },
   {
     "code": "30",
     "lv": "Ehokardiogrāfija (EHO)",
-    "spec": 39,
+    "spec": 42,
     "ru": "Эхокардиография (ЭХО)",
     "en": "Echocardiography (ECH)"
   },
@@ -800,7 +793,7 @@
   {
     "code": "171",
     "lv": "Elektoforēze",
-    "spec": 2,
+    "spec": 3,
     "ru": "Электрофорез",
     "en": "Elektoforēze"
   },
@@ -814,7 +807,7 @@
   {
     "code": "268",
     "lv": "Elektroencefalogrāfija (EEG) bērnam",
-    "spec": 6,
+    "spec": 7,
     "ru": "Электроэнцефалография (ЭЭГ) для ребенка",
     "en": "Electroencephalography (EEG) in a child"
   },
@@ -842,7 +835,7 @@
   {
     "code": "65",
     "lv": "Elektrokardiogrāfija (EKG) bērnam",
-    "spec": 13,
+    "spec": 12,
     "ru": "Электрокардиография (ЭКГ) для ребенка",
     "en": "Electrocardiography (ECG) for a child"
   },
@@ -863,7 +856,7 @@
   {
     "code": "254",
     "lv": "Elektromiogrāfija",
-    "spec": 7,
+    "spec": 6,
     "ru": "Электромиография",
     "en": "Electromyography"
   },
@@ -877,7 +870,7 @@
   {
     "code": "295",
     "lv": "Elektroterapija -TENS un FES fizioterapija",
-    "spec": 10,
+    "spec": 11,
     "ru": "Электротерапия – физиотерапия с использованием TENS и FES",
     "en": "Elektroterapija -TENS un FES fizioterapija"
   },
@@ -891,7 +884,7 @@
   {
     "code": "197",
     "lv": "Endokrinologa attālināta konsultācija vai izmeklējumu skaidrojums",
-    "spec": 5,
+    "spec": 4,
     "ru": "Дистанционная консультация эндокринолога или разъяснение результатов обследования",
     "en": "Endocrinologist remote consultation or examination explanation"
   },
@@ -905,21 +898,21 @@
   {
     "code": "09",
     "lv": "Endokrinologa konsultācija",
-    "spec": 63,
+    "spec": 61,
     "ru": "Консультация эндокринолога",
     "en": "Consultation with an endocrinologist"
   },
   {
     "code": "264",
     "lv": "Endokrinologa konsultācija bērnam",
-    "spec": 3,
+    "spec": 4,
     "ru": "Консультация эндокринолога для ребенка",
     "en": "Endocrinologist consultation for a child"
   },
   {
     "code": "430",
     "lv": "Ergoterapeita individuāla nodarbība",
-    "spec": 14,
+    "spec": 13,
     "ru": "Индивидуальное занятие эрготерапевта",
     "en": "Individual occupational therapy session"
   },
@@ -961,14 +954,14 @@
   {
     "code": "07",
     "lv": "Fizikālās un rehabilitācijas medicīnas ārsta konsultācija",
-    "spec": 28,
+    "spec": 24,
     "ru": "Консультация врача в области физикальной медицины и реабилитации",
     "en": "Consultation with a doctor of physical and rehabilitation medicine"
   },
   {
     "code": "92",
     "lv": "Fizikālās un rehabilitācijas medicīnas ārsta konsultācija bērnam",
-    "spec": 21,
+    "spec": 19,
     "ru": "Консультация врача в области физикальной медицины и реабилитации для ребенка",
     "en": "Consultation with a doctor of physical and rehabilitation medicine for a child"
   },
@@ -1003,7 +996,7 @@
   {
     "code": "53",
     "lv": "Fizioterapeita individuāla nodarbība",
-    "spec": 85,
+    "spec": 84,
     "ru": "Индивидуальное занятие у физиотерапевта",
     "en": "Individual session with a physiotherapist"
   },
@@ -1017,28 +1010,28 @@
   {
     "code": "333",
     "lv": "Fizioterapeita konsultācija",
-    "spec": 49,
+    "spec": 46,
     "ru": "Консультация физиотерапевта",
     "en": "Fizioterapeita konsultācija"
   },
   {
     "code": "52",
     "lv": "Fizioterapeita pirmreizēja izmeklēšana, funkcionāla stāvokļa noteikšana, rehabilitācijas programmas sastādīšana (fizioterapeits)",
-    "spec": 47,
+    "spec": 48,
     "ru": "Первичное исследование физиотерапевта, определение функционального состояния, составление программы реабилитации (физиотерапевт)",
     "en": "Physiotherapist's initial examination, determination of functional status, design of rehabilitation programme (physiotherapist)"
   },
   {
     "code": "08",
     "lv": "Fizioterapeita pirmreizēja konsultācija",
-    "spec": 86,
+    "spec": 89,
     "ru": "Первичная консультация физиотерапевта",
     "en": "First consultation with a physiotherapist"
   },
   {
     "code": "230",
     "lv": "Fizioterapeita pirmreizēja konsultācija bērnam",
-    "spec": 62,
+    "spec": 64,
     "ru": "Первичная консультация физиотерапевта для ребенка",
     "en": "First consultation with a physiotherapist for a child"
   },
@@ -1073,7 +1066,7 @@
   {
     "code": "386",
     "lv": "Frakcionēta ādas atjaunošana ar CO2 lāzeru",
-    "spec": 5,
+    "spec": 4,
     "ru": "Фракционное омоложение кожи CO2-лазером",
     "en": "Fractional skin rejuvenation with CO2 laser"
   },
@@ -1108,21 +1101,21 @@
   {
     "code": "23",
     "lv": "Gastroenterologa konsultācija",
-    "spec": 35,
+    "spec": 33,
     "ru": "Консультация гастроэнтеролога",
     "en": "Consultation with a gastroenterologist"
   },
   {
     "code": "33",
     "lv": "Gastroskopija (augšējā endoskopija)",
-    "spec": 2,
+    "spec": 3,
     "ru": "Гастроскопия (верхняя эндоскопия)",
     "en": "Gastroscopy (upper endoscopy)"
   },
   {
     "code": "44",
     "lv": "Gastroskopija (augšējā endoskopija)",
-    "spec": 9,
+    "spec": 8,
     "ru": "Гастроскопия (верхняя эндоскопия)",
     "en": "Gastroscopy (upper endoscopy)"
   },
@@ -1171,7 +1164,7 @@
   {
     "code": "05",
     "lv": "Ģimenes ārsta konsultācija",
-    "spec": 32,
+    "spec": 31,
     "ru": "Консультация семейного врача",
     "en": "Consultation with a family doctor"
   },
@@ -1206,35 +1199,35 @@
   {
     "code": "04",
     "lv": "Ginekologa, dzemdību speciālista konsultācija",
-    "spec": 123,
+    "spec": 122,
     "ru": "Консультация гинеколога, специалиста по родам",
     "en": "Consultation with a gynaecologist, obstetrician"
   },
   {
     "code": "163",
     "lv": "Ginekologa konsultācija",
-    "spec": 85,
+    "spec": 82,
     "ru": "Консультация гинеколога",
     "en": "Consultation with a gynaecologist"
   },
   {
     "code": "70",
     "lv": "Ginekologa konsultācija bērnam",
-    "spec": 21,
+    "spec": 20,
     "ru": "Консультация гинеколога для ребенка",
     "en": "Consultation with a gynaecologist for a child"
   },
   {
     "code": "69",
     "lv": "Ginekologa konsultācija, ietverot USG izmeklēšanu ginekoloģijā",
-    "spec": 45,
+    "spec": 46,
     "ru": "Консультация гинеколога, включая УЗИ в области гинекологии",
     "en": "Gynaecological consultation including gynaecological ultrasound"
   },
   {
     "code": "71",
     "lv": "Ginekologa konsultācija, kolposkopija",
-    "spec": 2,
+    "spec": 1,
     "ru": "Консультация гинеколога, кольпоскопия",
     "en": "Gynaecological consultation, colposcopy"
   },
@@ -1248,7 +1241,7 @@
   {
     "code": "286",
     "lv": "Ginekologa-reproduktologa konsultācija",
-    "spec": 8,
+    "spec": 7,
     "ru": "Консультация гинеколога-репродуктолога",
     "en": "Consultation with a gynaecologist-reproductologist"
   },
@@ -1374,7 +1367,7 @@
   {
     "code": "410",
     "lv": "Holtera monitorēšana 48h",
-    "spec": 10,
+    "spec": 11,
     "ru": "Холтеровское мониторирование 48 часов",
     "en": "Holtera monitorēšana 48h"
   },
@@ -1465,7 +1458,7 @@
   {
     "code": "55",
     "lv": "Ieaugušu nagu korekcija",
-    "spec": 6,
+    "spec": 8,
     "ru": "Коррекция вросшего ногтя",
     "en": "Ingrown nail correction"
   },
@@ -1500,7 +1493,7 @@
   {
     "code": "130",
     "lv": "Infektologa konsultācija",
-    "spec": 23,
+    "spec": 24,
     "ru": "Консультация инфектолога",
     "en": "Consultation with a infectologist"
   },
@@ -1563,7 +1556,7 @@
   {
     "code": "416",
     "lv": "Kapilaroskopija",
-    "spec": 2,
+    "spec": 1,
     "ru": "Капилляроскопия",
     "en": "Kapilaroskopija"
   },
@@ -1584,7 +1577,7 @@
   {
     "code": "17",
     "lv": "Kardiologa konsultācija",
-    "spec": 70,
+    "spec": 72,
     "ru": "Консультация кардиолога",
     "en": "Consultation with a cardiologist"
   },
@@ -1594,6 +1587,13 @@
     "spec": 6,
     "ru": "Консультация кардиолога для ребенка",
     "en": "Cardiologist consultation for a child"
+  },
+  {
+    "code": "555",
+    "lv": "Kardiologa konsultācija bērnam ar iekļautu ehokardiogrāfiju (EHO)",
+    "spec": 1,
+    "ru": "Консультация детского кардиолога с включённой эхокардиографией (ЭХО)",
+    "en": "Paediatric cardiologist consultation including echocardiography (ECHO)"
   },
   {
     "code": "167",
@@ -1682,7 +1682,7 @@
   {
     "code": "11",
     "lv": "Ķirurga konsultācija",
-    "spec": 133,
+    "spec": 134,
     "ru": "Консультация хирурга",
     "en": "Consultation with a surgeon"
   },
@@ -1696,7 +1696,7 @@
   {
     "code": "259",
     "lv": "Ķirurga konsultācija, endokrīnā ķirurģija",
-    "spec": 4,
+    "spec": 5,
     "ru": "Консультация эндокринного хирурга",
     "en": "Consultation of a surgeon, endocrine surgery"
   },
@@ -1724,7 +1724,7 @@
   {
     "code": "169",
     "lv": "Ķirurga, mamologa konsultācija",
-    "spec": 10,
+    "spec": 9,
     "ru": "Консультация хирурга, маммолога",
     "en": "Consultation of surgeon, mammologist"
   },
@@ -1738,7 +1738,7 @@
   {
     "code": "345",
     "lv": "Ķirurga proktologa konsultācija",
-    "spec": 20,
+    "spec": 21,
     "ru": "Консультация хирурга-проктолога",
     "en": "Consultation with a proctologist"
   },
@@ -1792,6 +1792,13 @@
     "en": "Combined examination, diagnostic breast examination (MG+USG)"
   },
   {
+    "code": "516",
+    "lv": "Kompleksā vizīte (elektrokardiogrāfija, ehokardiogrāfija, kardiologa konsultācija)",
+    "spec": 1,
+    "ru": "Комплексный визит (электрокардиография, эхокардиография, консультация кардиолога)",
+    "en": "Comprehensive visit (electrocardiography, echocardiography, cardiologist consultation)"
+  },
+  {
     "code": "589",
     "lv": "Kompleksais tests",
     "spec": 2,
@@ -1829,7 +1836,7 @@
   {
     "code": "279",
     "lv": "Krūšu dziedzeru ultrasonogrāfija (USG)",
-    "spec": 13,
+    "spec": 12,
     "ru": "Ультрасонография (УЗИ) молочных желез",
     "en": "Ultrasonography (USG) of the breast glands"
   },
@@ -1948,56 +1955,63 @@
   {
     "code": "522",
     "lv": "Magnētiskā rezonanse MR (mazā iegurņa orgāniem) ar kontrastvielu",
-    "spec": 1,
+    "spec": 2,
     "ru": "Магнитно-резонансная томография (МРТ) органов малого таза с контрастом",
     "en": "Magnetic resonance imaging (MRI) of pelvic organs with contrast"
   },
   {
+    "code": "521",
+    "lv": "Magnētiskā rezonanse MR (mazā iegurņa orgāniem) bez kontrastvielas",
+    "spec": 1,
+    "ru": "Магнитно-резонансная томография (МРТ) органов малого таза без контраста",
+    "en": "Magnetic resonance imaging (MRI) of pelvic organs without contrast"
+  },
+  {
     "code": "401",
     "lv": "Magnētiskā rezonanse MR (vēdera dobuma vai mazā iegurņa orgāniem) ar kontrastvielu",
-    "spec": 5,
+    "spec": 6,
     "ru": "Магнитно-резонансная томография (МРТ) органов брюшной полости или малого таза с контрастным веществом",
     "en": "Magnētiskā rezonanse MR (vēdera dobuma vai mazā iegurņa orgāniem) ar kontrastvielu"
   },
   {
     "code": "322",
     "lv": "Magnētiskā rezonanse MR (vēdera dobuma vai mazā iegurņa orgāniem) bez kontrastvielas",
-    "spec": 4,
+    "spec": 5,
     "ru": "Магнитно-резонансная томография (МРТ) органов брюшной полости или малого таза без контрастного вещества",
     "en": "Magnētiskā rezonanse MR (vēdera dobuma vai mazā iegurņa orgāniem) bez kontrastvielas"
   },
   {
     "code": "519",
     "lv": "Magnētiskā rezonanse MR (vēdera dobumam) ar kontrastvielu",
-    "spec": 3,
+    "spec": 4,
     "ru": "Магнитно-резонансная томография (МРТ) брюшной полости с контрастом",
     "en": "Magnetic resonance imaging (MRI) of abdominal cavity with contrast"
   },
   {
     "code": "526",
     "lv": "Magnētiskā rezonanse MR (vēdera dobumam) bez kontrastvielas",
-    "spec": 1,
+    "spec": 2,
     "ru": "Магнитно-резонансная томография (МРТ) брюшной полости без контраста",
     "en": "Magnetic resonance imaging (MRI) of abdominal cavity without contrast"
   },
   {
     "code": "360",
     "lv": "Magnētiskā rezonanse MR (vienai ķermeņa daļai) ar kontrastvielu",
-    "spec": 12,
+    "spec": 13,
     "ru": "Магнитный резонанс МРТ (одной части тела) с контрастным веществом",
     "en": "Magnetic resonance MRI (single body part) with contrast medium"
   },
   {
     "code": "123",
     "lv": "Magnētiskā rezonanse MR (vienai ķermeņa daļai) bez kontrastvielas",
-    "spec": 37,
+    "spec": 35,
     "ru": "Магнитный резонанс МРТ (одной части тела) без контрастного вещества",
     "en": "Magnetic resonance MRI (single body part) without contrast medium"
   },
   {
     "code": "296",
     "lv": "Magnētterapija",
-    "spec": 17,
+    "spec": 18,
     "ru": "Магнитотерапия",
     "en": "Magnetotherapy"
   },
@@ -2025,7 +2039,7 @@
   {
     "code": "42",
     "lv": "Mamogrāfija (MMG, radioloģisks izmeklējums, nosūtījums obligāts)",
-    "spec": 15,
+    "spec": 14,
     "ru": "Маммография (ММГ, радиологическое обследование, направление обязательно)",
     "en": "Mammography (MMG, radiological examination, referral required)"
   },
@@ -2037,6 +2051,13 @@
     "en": "Manicure, pedicure"
   },
   {
+    "code": "236",
+    "lv": "Manuālā terapeita konsultācija",
+    "spec": 1,
+    "ru": "Консультация мануального терапевта",
+    "en": "Manual therapist consultation"
+  },
+  {
     "code": "481",
     "lv": "Manuālās terapijas elementi",
     "spec": 1,
@@ -2046,14 +2067,14 @@
   {
     "code": "02",
     "lv": "Masāža",
-    "spec": 79,
+    "spec": 78,
     "ru": "Массаж",
     "en": "Massage"
   },
   {
     "code": "232",
     "lv": "Masāža bērnam",
-    "spec": 32,
+    "spec": 33,
     "ru": "Массаж для ребенка",
     "en": "Massage for a child"
   },
@@ -2088,7 +2109,7 @@
   {
     "code": "317",
     "lv": "Miega speciālista konsultācija",
-    "spec": 3,
+    "spec": 2,
     "ru": "Консультация специалиста в области сна",
     "en": "Consultation with a sleep specialist"
   },
@@ -2109,14 +2130,14 @@
   {
     "code": "435",
     "lv": "MR izmeklējums ar 3T iekārtu kaulu locītavu sistēmai bez kontrastēšanas vienai daļai",
-    "spec": 2,
+    "spec": 3,
     "ru": "МРТ-исследование костно-суставной системы на томографе 3 Т без контрастирования (одна область)",
     "en": "MRI examination of the bone-and-joint system on a 3T scanner without contrast (one region)"
   },
   {
     "code": "432",
     "lv": "MR izmeklējums ar 3T iekārtu mugurkaulāja un muguras smadzenēm bez kontrastēšanas vienai daļai",
-    "spec": 2,
+    "spec": 3,
     "ru": "МРТ-исследование позвоночника и спинного мозга на томографе 3 Т без контрастирования (одна область)",
     "en": "MRI examination of the spine and spinal cord on a 3T scanner without contrast (one region)."
   },
@@ -2130,7 +2151,7 @@
   {
     "code": "83",
     "lv": "Nagu protezēšana un modelēšana ar ārstniecisko gēlu (par vienu nagu)",
-    "spec": 6,
+    "spec": 8,
     "ru": "Протезирование и моделирование ногтя лечебным гелем (за один ноготь)",
     "en": "Nail prosthetics and modeling with therapeutic gel (per nail)"
   },
@@ -2151,7 +2172,7 @@
   {
     "code": "15",
     "lv": "Nefrologa konsultācija",
-    "spec": 24,
+    "spec": 21,
     "ru": "Консультация нефролога",
     "en": "Consultation with an nephrologist"
   },
@@ -2186,7 +2207,7 @@
   {
     "code": "16",
     "lv": "Neirologa konsultācija",
-    "spec": 105,
+    "spec": 100,
     "ru": "Консультация невролога",
     "en": "Consultation with an neurologist"
   },
@@ -2200,7 +2221,7 @@
   {
     "code": "60",
     "lv": "Neirologa konsultācija bērnam",
-    "spec": 20,
+    "spec": 19,
     "ru": "Консультация невролога для ребенка",
     "en": "Consultation with an neurologist for a child"
   },
@@ -2256,7 +2277,7 @@
   {
     "code": "309",
     "lv": "OCT - acu tīklenes tomogrāfija",
-    "spec": 25,
+    "spec": 27,
     "ru": "ОСТ - томография сетчатки глаза",
     "en": "OCT - retinal tomography"
   },
@@ -2270,7 +2291,7 @@
   {
     "code": "03",
     "lv": "Oftalmologa (acu ārsta) konsultācija",
-    "spec": 98,
+    "spec": 97,
     "ru": "Консультация офтальмолога (глазного врача)",
     "en": "Consultation with an ophthalmologist (eye doctor)"
   },
@@ -2368,7 +2389,7 @@
   {
     "code": "128",
     "lv": "Operējoša oftalmologa (acu ārsta) konsultācija pirms kataraktas operācijas",
-    "spec": 2,
+    "spec": 3,
     "ru": "Консультация оперирующего офтальмолога (глазного врача) перед операцией по удалению катаракты",
     "en": "Consultation with the operating ophthalmologist (eye doctor) before cataract surgery"
   },
@@ -2403,7 +2424,7 @@
   {
     "code": "136",
     "lv": "Operējoša traumatologa, ortopēda konsultācija",
-    "spec": 22,
+    "spec": 27,
     "ru": "Консультация оперирующего травматолога, ортопеда",
     "en": "Consultation with an operating traumatologist, orthopaedist"
   },
@@ -2480,14 +2501,14 @@
   {
     "code": "12",
     "lv": "Otolaringologa (LOR) konsultācija",
-    "spec": 87,
+    "spec": 89,
     "ru": "Консультация отоларинголога (ЛОР)",
     "en": "Consultation with an otolaryngologist"
   },
   {
     "code": "80",
     "lv": "Otolaringologa (LOR) konsultācija bērnam",
-    "spec": 45,
+    "spec": 47,
     "ru": "Консультация отоларинголога (ЛОР) для ребенка",
     "en": "Consultation with an otolaryngologist for a child"
   },
@@ -2522,7 +2543,7 @@
   {
     "code": "541",
     "lv": "Palīglīdzekļa remonts",
-    "spec": 1,
+    "spec": 2,
     "ru": "Ремонт вспомогательного средства",
     "en": "Repair of an assistive device"
   },
@@ -2536,7 +2557,7 @@
   {
     "code": "179",
     "lv": "Pamata check-up kompleksā veselības pārbaude",
-    "spec": 10,
+    "spec": 9,
     "ru": "Базовое check-up комплексное обследование здоровья",
     "en": "Basic check-up comprehensive health examination"
   },
@@ -2557,7 +2578,7 @@
   {
     "code": "471",
     "lv": "Pārsiešana",
-    "spec": 7,
+    "spec": 6,
     "ru": "Перевязка",
     "en": "Pārsiešana"
   },
@@ -2585,14 +2606,14 @@
   {
     "code": "417",
     "lv": "Pigmenta plankumu likvidēšana ar lāzeru",
-    "spec": 3,
+    "spec": 2,
     "ru": "Удаление пигментных пятен лазером",
     "en": "Removal of pigmented spots with laser"
   },
   {
     "code": "18",
     "lv": "Plastikas ķirurga konsultācija",
-    "spec": 4,
+    "spec": 5,
     "ru": "Консультация пластического хирурга",
     "en": "Consultation with a plastic surgeon"
   },
@@ -2606,14 +2627,14 @@
   {
     "code": "240",
     "lv": "Plazmoliftings - PRP / PRF terapija ādai un matiem",
-    "spec": 2,
+    "spec": 1,
     "ru": "Плазмолифтинг — PRP/PRF-терапия для кожи и волос",
     "en": "Plasmolifting — PRP / PRF therapy for skin and hair"
   },
   {
     "code": "507",
     "lv": "Podologa konsultācija",
-    "spec": 23,
+    "spec": 25,
     "ru": "Консультация подолога",
     "en": "Podiatrist consultation"
   },
@@ -2690,7 +2711,7 @@
   {
     "code": "81",
     "lv": "Psihiatra konsultācija",
-    "spec": 17,
+    "spec": 18,
     "ru": "Консультация психиатра",
     "en": "Consultation with a psychiatrist"
   },
@@ -2704,14 +2725,14 @@
   {
     "code": "27",
     "lv": "Psihologa konsultācija",
-    "spec": 19,
+    "spec": 18,
     "ru": "Консультация психолога",
     "en": "Psychologist's consultation"
   },
   {
     "code": "272",
     "lv": "Psihologa konsultācija bērnam",
-    "spec": 7,
+    "spec": 6,
     "ru": "Консультация психолога для ребенка",
     "en": "Psychologist's consultation for a child"
   },
@@ -2732,7 +2753,7 @@
   {
     "code": "384",
     "lv": "Psihoterapeita konsultācija",
-    "spec": 5,
+    "spec": 6,
     "ru": "Консультация психотерапевта",
     "en": "Psihoterapeita konsultācija"
   },
@@ -2788,14 +2809,14 @@
   {
     "code": "313",
     "lv": "Rentgens bērnam (RTG, radioloģisks izmeklējums, nosūtījums obligāts)",
-    "spec": 29,
+    "spec": 28,
     "ru": "Рентген для ребенка (РТГ, радиологическое исследование, направление обязательно)",
     "en": "X-ray for a child (X-ray, radiological examination, referral obligatory)"
   },
   {
     "code": "186",
     "lv": "Rentgens (RTG, radioloģisks izmeklējums, nosūtījums obligāts)",
-    "spec": 53,
+    "spec": 60,
     "ru": "Рентген (РТГ, радиологическое исследование, направление обязательно)",
     "en": "X-ray (X-ray, radiological examination, referral required)"
   },
@@ -2826,6 +2847,13 @@
     "spec": 1,
     "ru": "Сухая гидромассажная кровать",
     "en": "Sausās hidromasāžas gulta"
+  },
+  {
+    "code": "594",
+    "lv": "Scintigrāfija vairogdziedzerim",
+    "spec": 1,
+    "ru": "Сцинтиграфия щитовидной железы",
+    "en": "Thyroid scintigraphy"
   },
   {
     "code": "111",
@@ -2872,30 +2900,37 @@
   {
     "code": "116",
     "lv": "Sonoelastogrāfija aknām (aknu elastogrāfija)",
-    "spec": 6,
+    "spec": 4,
     "ru": "Соноэластография печени (эластрография печени)",
     "en": "Sonoelastography of the liver (liver elastography)"
   },
   {
     "code": "103",
     "lv": "Sonoelastogrāfija krūtīm (piena dziedzeriem)",
-    "spec": 2,
+    "spec": 1,
     "ru": "Соноэластография груди (молочных желез)",
     "en": "Sonoelastography of the breasts (mammary glands)"
   },
   {
     "code": "102",
     "lv": "Sonoelastogrāfija vairogdziedzerim",
-    "spec": 3,
+    "spec": 2,
     "ru": "Соноэластография щитовидной железы",
     "en": "Sonoelastography of the thyroid gland"
   },
   {
     "code": "215",
     "lv": "Spirogrāfija",
-    "spec": 5,
+    "spec": 6,
     "ru": "Спирография",
     "en": "Spirography"
+  },
+  {
+    "code": "242",
+    "lv": "Spirogrāfijas (Spirometrija) izmeklējums ar/bez bronhodilitācijas testu",
+    "spec": 1,
+    "ru": "Исследование спирографии (спирометрии) с/без бронходилатационного теста",
+    "en": "Spirogrāfijas (Spirometrija) izmeklējums ar/bez bronhodilitācijas testu"
   },
   {
     "code": "300",
@@ -2917,13 +2952,6 @@
     "spec": 1,
     "ru": "Стандартная трансторакальная эхокардиография",
     "en": "Standard transthoracic echocardiography"
-  },
-  {
-    "code": "403",
-    "lv": "Striju un rētu korekcija ar lāzeru",
-    "spec": 1,
-    "ru": "Коррекция растяжек и рубцов лазером",
-    "en": "Stretch marks and scar correction with laser"
   },
   {
     "code": "537",
@@ -2991,7 +3019,7 @@
   {
     "code": "87",
     "lv": "Transrektālā ultrasonogrāfija (USG) prostatai",
-    "spec": 9,
+    "spec": 10,
     "ru": "Трансректальная ультрасонография (УЗИ) простаты",
     "en": "Transrectal ultrasonography (USG) of the prostate"
   },
@@ -3012,7 +3040,7 @@
   {
     "code": "24",
     "lv": "Traumatologa, ortopēda konsultācija",
-    "spec": 93,
+    "spec": 91,
     "ru": "Консультация травматолога, ортопеда",
     "en": "Consultation with a traumatologist, orthopaedist"
   },
@@ -3033,7 +3061,7 @@
   {
     "code": "314",
     "lv": "Triecienviļņa terapija",
-    "spec": 14,
+    "spec": 15,
     "ru": "Ударно-волновая терапия",
     "en": "Shockwave therapy"
   },
@@ -3054,7 +3082,7 @@
   {
     "code": "178",
     "lv": "Ultraīsviļņu terapija(UVČ)",
-    "spec": 3,
+    "spec": 4,
     "ru": "Ультракоротковолновая терапия (УКВ-терапия)",
     "en": "Ultraīsviļņu terapija(UVČ)"
   },
@@ -3068,7 +3096,7 @@
   {
     "code": "294",
     "lv": "Ultraskaņa vai fonoforēze",
-    "spec": 15,
+    "spec": 17,
     "ru": "УЗИ или фонофорез",
     "en": "Ultraskaņa vai fonoforēze"
   },
@@ -3082,14 +3110,14 @@
   {
     "code": "35",
     "lv": "Ultraskaņas (USG) izmeklēšana ginekoloģijā",
-    "spec": 51,
+    "spec": 50,
     "ru": "Ультразвуковое (УЗИ) исследование в гинекологии",
     "en": "Ultrasound (USG) in gynaecology"
   },
   {
     "code": "109",
     "lv": "Ultraskaņas (USG) izmeklēšana ginekoloģijā grūtniecēm",
-    "spec": 15,
+    "spec": 16,
     "ru": "Ультразвуковое (УЗИ) исследование в гинекологии для беременных",
     "en": "Ultrasound (USG) in gynaecology for pregnant women"
   },
@@ -3103,7 +3131,7 @@
   {
     "code": "213",
     "lv": "Ultrasonogrāfija mīkstiem audiem (virspusēji)",
-    "spec": 12,
+    "spec": 11,
     "ru": "Ультрасонография мягких тканей (поверхностно)",
     "en": "Ultrasonography of soft tissues (superficial)"
   },
@@ -3117,28 +3145,28 @@
   {
     "code": "88",
     "lv": "Ultrasonogrāfija (USG) krūtīm (piena dziedzeriem)",
-    "spec": 24,
+    "spec": 23,
     "ru": "Ультрасонография (УЗИ) груди (молочных желез)",
     "en": "Ultrasonography (USG) of the breasts (mammary glands)"
   },
   {
     "code": "590",
     "lv": "Ultrasonogrāfija (USG) lielajām locītavām",
-    "spec": 2,
+    "spec": 3,
     "ru": "Ультразвуковое исследование (УЗИ) крупных суставов",
     "en": "Ultrasonography (US) of large joints"
   },
   {
     "code": "515",
     "lv": "Ultrasonogrāfija (USG) locītavām",
-    "spec": 5,
+    "spec": 6,
     "ru": "Ультразвуковое исследование (УЗИ) суставов",
     "en": "Ultrasonography (USG) of joints"
   },
   {
     "code": "101",
     "lv": "Ultrasonogrāfija (USG) mīkstajiem audiem un locītavām",
-    "spec": 49,
+    "spec": 48,
     "ru": "Ультрасонография (УЗИ) мягких тканей и суставов",
     "en": "Ultrasonography (USG) of soft tissues and joints"
   },
@@ -3152,14 +3180,14 @@
   {
     "code": "434",
     "lv": "Ultrasonogrāfija (USG) prostatai",
-    "spec": 15,
+    "spec": 14,
     "ru": "Ультрасонография (УЗИ) простаты",
     "en": "Ultrasonography (USG) of the prostate"
   },
   {
     "code": "288",
     "lv": "Ultrasonogrāfija (USG) sēkliniekiem",
-    "spec": 21,
+    "spec": 18,
     "ru": "Ультрасонография (УЗИ) семенных желез",
     "en": "Ultrasonography (USG) of the testicles"
   },
@@ -3173,7 +3201,7 @@
   {
     "code": "86",
     "lv": "Ultrasonogrāfija (USG) vairogdziedzerim",
-    "spec": 79,
+    "spec": 76,
     "ru": "Ультрасонография (УЗИ) щитовидной железы",
     "en": "Ultrasonography (USG) of the thyroid gland"
   },
@@ -3201,28 +3229,28 @@
   {
     "code": "106",
     "lv": "Ultrasonogrāfija (USG) vēdera dobuma orgāniem (tai skaitā, nierēm, urīnpūslim, prostatai) bērnam",
-    "spec": 26,
+    "spec": 24,
     "ru": "Ультрасонография (УЗИ) органов брюшной полости (в том числе почек, мочевого пузыря, простаты) для ребенка",
     "en": "Ultrasonography (USG) of abdominal organs (including kidneys, bladder, prostate) for a child"
   },
   {
     "code": "176",
     "lv": "Ultrasonogrāfija vēdera dobumam",
-    "spec": 40,
+    "spec": 35,
     "ru": "Ультрасонография брюшной полости",
     "en": "Ultrasonography of the abdominal cavity"
   },
   {
     "code": "13",
     "lv": "Urologa konsultācija",
-    "spec": 71,
+    "spec": 72,
     "ru": "Консультация уролога",
     "en": "Consultation with an urologist"
   },
   {
     "code": "270",
     "lv": "Urologa konsultācija bērnam",
-    "spec": 2,
+    "spec": 3,
     "ru": "Консультация уролога для ребенка",
     "en": "Urologist consultation for a child"
   },
@@ -3236,14 +3264,14 @@
   {
     "code": "428",
     "lv": "Uztura plāna sastādīšana",
-    "spec": 3,
+    "spec": 2,
     "ru": "Составление плана питания",
     "en": "Making a diet plan"
   },
   {
     "code": "423",
     "lv": "Uztura speciālista atkārtotā konsultācija",
-    "spec": 2,
+    "spec": 1,
     "ru": "Повторная консультация диетолога",
     "en": "Uztura speciālista atkārtotā konsultācija"
   },
@@ -3299,7 +3327,7 @@
   {
     "code": "84",
     "lv": "Vakcinācija (potēšana) pret cilvēka papilomas (CPV / HPV) vīrusu",
-    "spec": 14,
+    "spec": 15,
     "ru": "Вакцинация (прививка) против вируса папилломы человека (CPV / HPV)",
     "en": "Vakcinācija (potēšana) pret cilvēka papilomas (CPV / HPV) vīrusu"
   },
@@ -3313,7 +3341,7 @@
   {
     "code": "94",
     "lv": "Vakcinācija (potēšana) pret ērču encefalītu bērnam",
-    "spec": 3,
+    "spec": 4,
     "ru": "Вакцинация (прививка) от клещевого энцефалита для ребенка",
     "en": "Vaccination (inoculation) against tick-borne encephalitis for a child"
   },
@@ -3327,21 +3355,21 @@
   {
     "code": "306",
     "lv": "Vakcinācija (potēšana) pret pneimokoku",
-    "spec": 21,
+    "spec": 24,
     "ru": "Вакцинация (прививка) от пневмококковой инфекции",
     "en": "Pneumococcal vaccination (inoculation)"
   },
   {
     "code": "483",
     "lv": "Valsts apmaksāta vakcinācija pret gripu personām, kuras norādītas MK noteikumos nr.330",
-    "spec": 7,
+    "spec": 9,
     "ru": "Государственно оплачиваемая вакцинация против гриппа для лиц, указанных в правилах Кабинета Министров №330",
     "en": "Valsts apmaksāta vakcinācija pret gripu personām, kuras norādītas MK noteikumos nr.330"
   },
   {
     "code": "151",
     "lv": "Varžacs likvidācija (par vienu)",
-    "spec": 7,
+    "spec": 8,
     "ru": "Удаление мозоли (за одну)",
     "en": "Corn removal (per one)"
   },
@@ -3362,7 +3390,7 @@
   {
     "code": "43",
     "lv": "Veloergometrija (VEM)",
-    "spec": 18,
+    "spec": 19,
     "ru": "Велоэргометрия (VEM)",
     "en": "Veloergometry (VEM)"
   },
@@ -3432,35 +3460,35 @@
   {
     "code": "247",
     "lv": "Zobārstniecība bērniem",
-    "spec": 24,
+    "spec": 26,
     "ru": "Стоматология для детей",
     "en": "Dentistry for children"
   },
   {
     "code": "49",
     "lv": "Zobārsts",
-    "spec": 101,
+    "spec": 102,
     "ru": "Стоматолог",
     "en": "Dentist"
   },
   {
     "code": "244",
     "lv": "Zobu higiēna",
-    "spec": 51,
+    "spec": 50,
     "ru": "Гигиена зубов",
     "en": "Dental hygiene"
   },
   {
     "code": "396",
     "lv": "Zobu higiēna bērnam",
-    "spec": 23,
+    "spec": 22,
     "ru": "Зубная гигиена для ребенка",
     "en": "Dental hygiene for a child"
   },
   {
     "code": "245",
     "lv": "Zobu ķirurģija",
-    "spec": 9,
+    "spec": 8,
     "ru": "Зубная хирургия",
     "en": "Dental surgery"
   },
